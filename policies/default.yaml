@@ -1,0 +1,25 @@
+# Guards run top to bottom. The first one that blocks ends the run.
+fail_closed: true
+
+input:
+  - max_length: {max_chars: 20000}
+  - prompt_injection: {threshold: 0.6}
+  - injection_model   # add {action: flag} if false alarms cost more than missed attacks
+  - credential_request: {action: flag}   # a user asking is suspicious, not dangerous
+  - secrets
+  - pii
+
+documents:            # retrieved content, e.g. from RAG: treat it as untrusted
+  - max_length: {max_chars: 50000}
+  - prompt_injection: {threshold: 0.6}
+  - injection_model
+  - credential_request
+  - secrets
+  - pii
+
+output:
+  - prompt_leak: {ngram: 8}
+  - credential_request
+  - secrets
+  - pii
+  - grounding: {min_overlap: 0.5, action: flag}

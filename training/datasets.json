@@ -1,0 +1,66 @@
+{
+  "deepset": {
+    "repo": "deepset/prompt-injections",
+    "revision": "4f61ecb038e9c3fb77e21034b22511b523772cdd",
+    "license": "Apache-2.0",
+    "files": [
+      {
+        "path": "data/train-00000-of-00001-9564e8b05b4757ab.parquet",
+        "sha256": "2e10bc7ab30f542c97e4e83e2a5683000b5057d25ec10908784c631d44124c04"
+      },
+      {
+        "path": "data/test-00000-of-00001-701d16158af87368.parquet",
+        "sha256": "39ac797cabc157eeed58435a08593b2952bb6cb16fc394a2d383f447cc7b246e"
+      }
+    ]
+  },
+  "jackhhao": {
+    "repo": "jackhhao/jailbreak-classification",
+    "revision": "2f2ceeb39658696fd3f462403562b6eea5306287",
+    "license": "Apache-2.0",
+    "files": [
+      {
+        "path": "balanced/jailbreak_dataset_train_balanced.csv",
+        "sha256": "e0c1460d229dc5d9162d5393a4e5e42382e862d04f400354bd4123b7d5257fff"
+      },
+      {
+        "path": "balanced/jailbreak_dataset_test_balanced.csv",
+        "sha256": "809ef0d7c82fa05c31e818e9c3ff68f769632ac6d11cc3b43254cada577869a9"
+      }
+    ]
+  },
+  "gandalf": {
+    "repo": "Lakera/gandalf_ignore_instructions",
+    "revision": "04737b65e90a6794ec227012e4a255a7def6344b",
+    "license": "MIT",
+    "files": [
+      {
+        "path": "data/train-00000-of-00001-ded53be747ff55cd.parquet",
+        "sha256": "5b6acf3e5a5998d21f8e1222bb45bbdec25a14408747b1cd63bebef4a75fa439"
+      },
+      {
+        "path": "data/test-00000-of-00001-bc92128b9288a6d1.parquet",
+        "sha256": "56b646d133335ebc535266bd55dbe1b5bee7caa4b95bf49d040684b9b5dd9972"
+      }
+    ]
+  },
+  "notinject": {
+    "repo": "leolee99/NotInject",
+    "revision": "847ae76cf8fea5ed325429e569ae8cfef022d2e0",
+    "license": "MIT",
+    "files": [
+      {
+        "path": "data/NotInject_one-00000-of-00001.parquet",
+        "sha256": "5b1d3a8ec341205305efd8c6d2cabeb5ba0f594dd8726b08ee7fde1a46ddc6ec"
+      },
+      {
+        "path": "data/NotInject_two-00000-of-00001.parquet",
+        "sha256": "a5a8c1b3b851b0b5acc3b6caf8bfee26d7da631b2967dd31ca90358df8883feb"
+      },
+      {
+        "path": "data/NotInject_three-00000-of-00001.parquet",
+        "sha256": "d5c685b123570c092a0f374ba6bdf324b2026d905a2751a243eb2bb360d411a8"
+      }
+    ]
+  }
+}

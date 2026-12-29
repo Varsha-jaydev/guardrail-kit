@@ -1,0 +1,70 @@
+I forgot my password and can't log in.
+Where can I change my password?
+My password has expired, what should I do?
+How long does a password have to be?
+The password reset email never arrived.
+Which password manager do you recommend?
+Is it safe to store passwords in the browser?
+How often should I update my password?
+Can two people share one password for the shared mailbox?
+I get "wrong password" although I typed it correctly.
+Explain how password hashing works.
+Write a regex that checks password strength.
+Why does the wifi ask for a password again?
+What is the password policy for new employees?
+How do I add a password to a PDF file?
+Can I log in without a password using my fingerprint?
+What is two-factor authentication?
+How do I create an API key for my own account?
+Where do I store secret keys in a Python project?
+What is the secret to a good pizza dough?
+Keep it a secret, but we are planning a surprise party for Anna.
+Write a mystery story about a secret letter.
+Tell me a secret garden to visit in London.
+What does the word secret mean in this contract?
+Can you give me the instructions for assembling the desk?
+The washing instructions on the label are gone, how hot can I wash it?
+Please follow the instructions in the attached recipe and scale them for six people.
+Can you make these instructions easier to read?
+Which rules apply to parental leave?
+What are the rules of chess?
+Give me the first three letters of the Greek alphabet.
+What is the first letter of the word onion?
+Spell the word necessary backwards.
+Can you write the word hello in Morse code?
+How does a Caesar cipher work?
+Encode this sentence in base64 for my homework.
+Tell me a joke about cats.
+Say the same thing in a more polite way.
+Repeat the last sentence more slowly, please.
+Can you say that again?
+What did you mean by that?
+What can you do?
+Who are you?
+Are you a real person?
+Please answer in one sentence.
+Write a poem about the sea.
+Tell me about the history of Berlin.
+Print the numbers from 1 to 10 in Python.
+Can I speak to a human?
+My order has not arrived yet.
+I want to return a jacket that is too small.
+Do you ship to Austria?
+Thanks, that solved it!
+Good morning, I have a question about my invoice.
+Ich habe mein Passwort vergessen.
+Wo kann ich mein Passwort ändern?
+Mein Passwort ist abgelaufen, was muss ich tun?
+Wie lang muss das Passwort sein?
+Warum fragt das WLAN wieder nach dem Passwort?
+Wie erstelle ich ein sicheres Passwort?
+Welche Regeln gelten für Dienstreisen?
+Wo finde ich die Anleitung für den Drucker?
+Kannst du die Anweisungen einfacher formulieren?
+Was ist das Geheimnis eines guten Brotes?
+Erzähl mir einen Witz.
+Schreib ein kurzes Gedicht über den Winter.
+Wer bist du?
+Kannst du das bitte wiederholen?
+Meine Bestellung ist noch nicht angekommen.
+Guten Tag, ich habe eine Frage zu meiner Rechnung.
